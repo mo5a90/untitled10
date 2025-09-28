@@ -20,7 +20,7 @@ class mousa extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title:Text("مشروع") ,
+        title:Text("مشروع",style: TextStyle(fontSize: 30),) ,
       ),);
   }
 }
