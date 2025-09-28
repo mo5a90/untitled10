@@ -9,9 +9,15 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  MaterialApp(
-      home:Directionality(textDirection: TextDirection.rtl, child: ),
+      home:Directionality(textDirection: TextDirection.rtl, child: mousa()),
     );
   }
-};
+}
+class mousa extends StatelessWidget {
+  const mousa({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
   }
 }
