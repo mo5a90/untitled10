@@ -24,7 +24,9 @@ class mousa extends StatelessWidget {
         title:Text("مشروع",style: TextStyle(fontSize: 30),) ,
       ),
       body: Container(
-        child: Column(),
+        child: Column(children: [
+          
+        ],),
       ),
     );
   }
