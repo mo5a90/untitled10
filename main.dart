@@ -26,6 +26,7 @@ class mousa extends StatelessWidget {
       body: Padding(
         padding: const EdgeInsets.all(8.0),
         child: Container(
+          alignment: Alignment.center,
           child: Column(children: [
             Stack()
           ],),
