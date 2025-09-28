@@ -9,7 +9,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  MaterialApp(
-      home:
+      home:Directionality(textDirection: TextDirection.rtl, child: ),
     );
   }
 };
