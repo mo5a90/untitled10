@@ -31,7 +31,7 @@ class mousa extends StatelessWidget {
             Stack(
               children: [
                 CircleAvatar(
-                  child: ,)
+                  child:Icon(icon) ,)
               ],
             )
           ],),
