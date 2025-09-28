@@ -23,7 +23,7 @@ class mousa extends StatelessWidget {
         centerTitle: true,
         title:Text("مشروع",style: TextStyle(fontSize: 30),) ,
       ),
-      body: ,
+      body: Container(),
     );
   }
 }
